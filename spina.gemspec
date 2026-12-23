@@ -31,7 +31,7 @@ Gem::Specification.new do |gem|
     "source_code_uri" => "https://github.com/SpinaCMS/Spina"
   }
 
-  gem.files = Dir["{app,config,db,lib,vendor}/**/*"] + ["Rakefile", "README.md"]
+  gem.files = Dir["{app,config,db,lib,vendor}/**/*"] + ["Rakefile", "README.md"] - ["app/assets/stylesheets/spina/application.tailwind.css"]
 
   gem.add_dependency "rails", ">= 7.0", "< 9.0"
   gem.add_dependency "bcrypt"
